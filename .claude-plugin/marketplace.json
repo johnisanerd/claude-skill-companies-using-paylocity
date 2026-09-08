@@ -1,0 +1,11 @@
+{
+  "name": "claude-skill-companies-using-paylocity",
+  "owner": { "name": "John Cole", "email": "29712567+johnisanerd@users.noreply.github.com" },
+  "metadata": { "description": "Discover companies that hire on Paylocity via the Apify Paylocity Jobs API.", "version": "1.0.0" },
+  "plugins": [
+    { "name": "apify-companies-using-paylocity", "source": "./apify-companies-using-paylocity", "skills": "./",
+      "description": "Find companies using Paylocity: enumerate recruiting boards from the public web archive with live open-jobs counts, for sales and sourcing. No key, MCP-ready.",
+      "keywords": ["apify", "paylocity", "companies using paylocity", "lead generation", "prospecting", "mcp", "claude"],
+      "category": "data-extraction", "version": "1.0.0" }
+  ]
+}
